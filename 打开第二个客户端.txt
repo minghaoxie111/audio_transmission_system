@@ -1,0 +1,4 @@
+# 设置Qt平台插件路径
+$env:QT_QPA_PLATFORM_PLUGIN_PATH='D:\PyCharm Projict\tongxinxitong\.venv\Lib\site-packages\PyQt5\Qt5\plugins\platforms'
+# 启动第二个客户端
+& "D:\PyCharm Projict\tongxinxitong\.venv\Scripts\python" "D:\PyCharm Projict\tongxinxitong\client.py"

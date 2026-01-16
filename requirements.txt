@@ -1,0 +1,13 @@
+# Python 3.12 兼容版本
+# PyAudio - 如果安装失败，请使用预编译wheel文件或pipwin
+# Windows用户可以从 https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio 下载
+pyaudio>=0.2.11
+# numpy - 更新到支持 Python 3.12 的版本
+numpy>=1.26.0
+# scipy - 更新到支持 Python 3.12 的版本
+scipy>=1.11.4
+# PyQt5 - 保持兼容
+PyQt5>=5.15.9
+# matplotlib - 保持兼容
+matplotlib>=3.7.2
+
